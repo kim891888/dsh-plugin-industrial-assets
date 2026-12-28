@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="iah-nut" x1="6" y1="5" x2="29" y2="32" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2B8A8F"/>
+      <stop offset="1" stop-color="#1E5C88"/>
+    </linearGradient>
+  </defs>
+  <path d="M17.6 3.6a1.8 1.8 0 0 1 1.8 0l10.4 6a1.8 1.8 0 0 1 .9 1.56v11.7a1.8 1.8 0 0 1-.9 1.56l-10.4 6a1.8 1.8 0 0 1-1.8 0l-10.4-6a1.8 1.8 0 0 1-.9-1.56v-11.7a1.8 1.8 0 0 1 .9-1.56l10.4-6Z" fill="url(#iah-nut)"/>
+  <circle cx="18.5" cy="15.3" r="4.2" fill="none" stroke="#F5FBFC" stroke-width="2.3"/>
+  <path d="M18.6 15.4h3.1l1.6-2.3 2 4.6 1.7-2.3h4.4" stroke="#F5FBFC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M7.4 25.4h17.2" stroke="#9BD4D2" stroke-width="1.7" stroke-linecap="round" opacity=".9"/>
+</svg>

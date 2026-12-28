@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "New Elite Equipment Asset Management",
+    "description": "An industrial equipment asset workbench for plant teams: inbound receiving, an asset ledger, spare-parts stock, repair work orders, and predictive maintenance driven by sensor thresholds and degradation trends. Open Equipment from the left sidebar. Demo data is included, JSON import/export is supported, and data stays only in this DSH profile's local browser storage; no real devices or external services are connected."
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "name": "dsh-plugin-industrial-assets",
+  "version": "1.0.0",
+  "description": "New Elite Equipment Asset Management: an industrial equipment asset workbench for DeepSeek Harness with inbound receiving, an asset ledger, spare parts, repair work orders, and predictive maintenance.",
+  "license": "MIT",
+  "author": "kim891888",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kim891888/dsh-plugin-industrial-assets.git"
+  },
+  "homepage": "https://github.com/kim891888/dsh-plugin-industrial-assets#readme",
+  "bugs": {
+    "url": "https://github.com/kim891888/dsh-plugin-industrial-assets/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "industrial-assets",
+    "asset-management",
+    "spare-parts",
+    "maintenance",
+    "predictive-maintenance"
+  ],
+  "type": "module",
+  "icon": "icon.svg",
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale/*.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node test/domain.test.mjs"
+  }
+}
