@@ -1,4 +1,4 @@
-# 新精英设备资产管理 · Industrial asset hub
+# 新精英设备资产管理 · New Elite Equipment Asset Management
 
 面向工厂设备部的工业设备资产管理工作台，以 DSH 原生左侧栏入口和主面板运行。它不是一个独立网页，也不会替换宿主界面。
 
